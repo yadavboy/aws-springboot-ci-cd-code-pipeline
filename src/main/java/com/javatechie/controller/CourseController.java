@@ -65,7 +65,7 @@ public class CourseController {
 
     @GetMapping("/welcome")
     public String greetings() {
-        return "Hello VIPIN , AWS CICD Example working fine !";
+        return "Hello Sheetal , AWS CICD Example working fine !";
     }
 
 
